@@ -2,7 +2,7 @@
   <img src="./catsleeping.GIF">
 </p>
 
-<h3 align="center">Hi, I'm Mari </h3>
+<h3 align="center">Hello, I'm Mari </h3>
 
 <p align="center">
  Systems Analysis and Development student <br>
