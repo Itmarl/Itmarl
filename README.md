@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./catsleeping.gif">
+  <img src="./catsleeping.GIF">
 </p>
 
 <h3 align="center">Hi, I'm Mari 👋</h3>
